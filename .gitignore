@@ -1,21 +1,16 @@
-## Build results
-[Bb]in/
-[Oo]bj/
-[Dd]ebug/
-[Rr]elease/
-x64/
-x86/
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
 build/
-bld/
+*.tsbuildinfo
 
-## NuGet
-*.nupkg
-*.snupkg
-.nuget/
-**/[Pp]ackages/*
-!**/[Pp]ackages/build/
+# Turbo
+.turbo/
 
-## IDE
+# IDE
 .vs/
 .vscode/
 .idea/
@@ -25,30 +20,39 @@ bld/
 *.sln.docstates
 *.csproj.user
 
-## Test results
+# .NET
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+*.nupkg
+*.snupkg
+
+# Test results
 [Tt]est[Rr]esult*/
-[Bb]uild[Ll]og.*
-TestResult.xml
 coverage*/
 *.coverage
 *.coveragexml
+TestResult.xml
 
-## Publish
+# Publish
 publish/
 
-## Logs
-*logs/
+# Logs
+logs/
+*.log
 
-## OS files
+# OS files
 .DS_Store
 Thumbs.db
 desktop.ini
 
-## Misc
+# Misc
 *.swp
 *~
 
-*bin/
-*obj/
-
-*appsettings.json
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+appsettings.json
