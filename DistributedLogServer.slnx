@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/DistributedLogServer.Api/DistributedLogServer.Api.csproj" />
+    <Project Path="src/DistributedLogServer.Application/DistributedLogServer.Application.csproj" />
+    <Project Path="src/DistributedLogServer.Domain/DistributedLogServer.Domain.csproj" />
+    <Project Path="src/DistributedLogServer.Infrastructure/DistributedLogServer.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/DistributedLogServer.Tests/DistributedLogServer.Tests.csproj" />
+  </Folder>
+</Solution>

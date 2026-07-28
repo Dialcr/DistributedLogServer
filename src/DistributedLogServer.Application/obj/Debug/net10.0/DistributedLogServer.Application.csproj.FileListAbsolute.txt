@@ -1,0 +1,15 @@
+/home/diego/Documents/programs/personal/mongodb/DistributedLogServer/src/DistributedLogServer.Application/bin/Debug/net10.0/DistributedLogServer.Application.deps.json
+/home/diego/Documents/programs/personal/mongodb/DistributedLogServer/src/DistributedLogServer.Application/bin/Debug/net10.0/DistributedLogServer.Application.dll
+/home/diego/Documents/programs/personal/mongodb/DistributedLogServer/src/DistributedLogServer.Application/bin/Debug/net10.0/DistributedLogServer.Application.pdb
+/home/diego/Documents/programs/personal/mongodb/DistributedLogServer/src/DistributedLogServer.Application/bin/Debug/net10.0/DistributedLogServer.Domain.dll
+/home/diego/Documents/programs/personal/mongodb/DistributedLogServer/src/DistributedLogServer.Application/bin/Debug/net10.0/DistributedLogServer.Domain.pdb
+/home/diego/Documents/programs/personal/mongodb/DistributedLogServer/src/DistributedLogServer.Application/obj/Debug/net10.0/DistributedLogServer.Application.csproj.AssemblyReference.cache
+/home/diego/Documents/programs/personal/mongodb/DistributedLogServer/src/DistributedLogServer.Application/obj/Debug/net10.0/DistributedLogServer.Application.GeneratedMSBuildEditorConfig.editorconfig
+/home/diego/Documents/programs/personal/mongodb/DistributedLogServer/src/DistributedLogServer.Application/obj/Debug/net10.0/DistributedLogServer.Application.AssemblyInfoInputs.cache
+/home/diego/Documents/programs/personal/mongodb/DistributedLogServer/src/DistributedLogServer.Application/obj/Debug/net10.0/DistributedLogServer.Application.AssemblyInfo.cs
+/home/diego/Documents/programs/personal/mongodb/DistributedLogServer/src/DistributedLogServer.Application/obj/Debug/net10.0/DistributedLogServer.Application.csproj.CoreCompileInputs.cache
+/home/diego/Documents/programs/personal/mongodb/DistributedLogServer/src/DistributedLogServer.Application/obj/Debug/net10.0/Distribu.29AD0999.Up2Date
+/home/diego/Documents/programs/personal/mongodb/DistributedLogServer/src/DistributedLogServer.Application/obj/Debug/net10.0/DistributedLogServer.Application.dll
+/home/diego/Documents/programs/personal/mongodb/DistributedLogServer/src/DistributedLogServer.Application/obj/Debug/net10.0/refint/DistributedLogServer.Application.dll
+/home/diego/Documents/programs/personal/mongodb/DistributedLogServer/src/DistributedLogServer.Application/obj/Debug/net10.0/DistributedLogServer.Application.pdb
+/home/diego/Documents/programs/personal/mongodb/DistributedLogServer/src/DistributedLogServer.Application/obj/Debug/net10.0/ref/DistributedLogServer.Application.dll

@@ -1,0 +1,10 @@
+**/bin/
+**/obj/
+**/.vs/
+**/.vscode/
+**/node_modules/
+**/logs/
+**/.git/
+*.user
+*.suo
+docker-compose.override.yml

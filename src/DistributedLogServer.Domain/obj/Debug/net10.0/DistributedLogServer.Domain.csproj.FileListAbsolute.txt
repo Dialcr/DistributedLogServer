@@ -1,0 +1,12 @@
+/home/diego/Documents/programs/personal/mongodb/DistributedLogServer/src/DistributedLogServer.Domain/bin/Debug/net10.0/DistributedLogServer.Domain.deps.json
+/home/diego/Documents/programs/personal/mongodb/DistributedLogServer/src/DistributedLogServer.Domain/bin/Debug/net10.0/DistributedLogServer.Domain.dll
+/home/diego/Documents/programs/personal/mongodb/DistributedLogServer/src/DistributedLogServer.Domain/bin/Debug/net10.0/DistributedLogServer.Domain.pdb
+/home/diego/Documents/programs/personal/mongodb/DistributedLogServer/src/DistributedLogServer.Domain/obj/Debug/net10.0/DistributedLogServer.Domain.csproj.AssemblyReference.cache
+/home/diego/Documents/programs/personal/mongodb/DistributedLogServer/src/DistributedLogServer.Domain/obj/Debug/net10.0/DistributedLogServer.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/diego/Documents/programs/personal/mongodb/DistributedLogServer/src/DistributedLogServer.Domain/obj/Debug/net10.0/DistributedLogServer.Domain.AssemblyInfoInputs.cache
+/home/diego/Documents/programs/personal/mongodb/DistributedLogServer/src/DistributedLogServer.Domain/obj/Debug/net10.0/DistributedLogServer.Domain.AssemblyInfo.cs
+/home/diego/Documents/programs/personal/mongodb/DistributedLogServer/src/DistributedLogServer.Domain/obj/Debug/net10.0/DistributedLogServer.Domain.csproj.CoreCompileInputs.cache
+/home/diego/Documents/programs/personal/mongodb/DistributedLogServer/src/DistributedLogServer.Domain/obj/Debug/net10.0/DistributedLogServer.Domain.dll
+/home/diego/Documents/programs/personal/mongodb/DistributedLogServer/src/DistributedLogServer.Domain/obj/Debug/net10.0/refint/DistributedLogServer.Domain.dll
+/home/diego/Documents/programs/personal/mongodb/DistributedLogServer/src/DistributedLogServer.Domain/obj/Debug/net10.0/DistributedLogServer.Domain.pdb
+/home/diego/Documents/programs/personal/mongodb/DistributedLogServer/src/DistributedLogServer.Domain/obj/Debug/net10.0/ref/DistributedLogServer.Domain.dll
