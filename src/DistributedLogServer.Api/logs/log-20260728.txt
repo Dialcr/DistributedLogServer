@@ -1,5 +1,0 @@
-2026-07-28 13:51:02.097 +02:00 [INF] MongoDB indexes initialized successfully.
-2026-07-28 13:51:02.200 +02:00 [WRN] Overriding address(es) 'https://localhost:7199, http://localhost:5134'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
-2026-07-28 13:54:51.721 +02:00 [INF] MongoDB indexes initialized successfully.
-2026-07-28 13:54:51.821 +02:00 [WRN] Overriding address(es) 'https://localhost:7199, http://localhost:5134'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
-2026-07-28 13:58:07.485 +02:00 [INF] Bulk inserted 100 log entries
