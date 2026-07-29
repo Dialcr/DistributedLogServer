@@ -2,6 +2,7 @@ using MongoDB.Bson;
 using MongoDB.Driver;
 using DistributedLogServer.Domain.Entities;
 using DistributedLogServer.Domain.Interfaces;
+using DistributedLogServer.Domain.Enums;
 using DistributedLogServer.Infrastructure.Mongo;
 
 namespace DistributedLogServer.Infrastructure.Repositories;
@@ -26,7 +27,7 @@ public class StatisticsService : IStatisticsService
         {
             new BsonDocument("$match", new BsonDocument
             {
-                { "level", new BsonDocument("$in", new BsonArray { "Error", "Critical" }) },
+                { "level", new BsonDocument("$in", new BsonArray { (int)LogLevel.Error, (int)LogLevel.Critical }) },
                 { "timestamp", new BsonDocument
                 {
                     { "$gte", startDate },
@@ -68,7 +69,7 @@ public class StatisticsService : IStatisticsService
                 { "count", new BsonDocument("$sum", 1) },
                 { "errorCount", new BsonDocument("$sum", new BsonDocument("$cond", new BsonArray
                 {
-                    new BsonDocument("$in", new BsonArray { "$level", new BsonArray { "Error", "Critical" } }),
+                    new BsonDocument("$in", new BsonArray { "$level", new BsonArray { (int)LogLevel.Error, (int)LogLevel.Critical } }),
                     1,
                     0
                 }))},
@@ -102,7 +103,7 @@ public class StatisticsService : IStatisticsService
         {
             new BsonDocument("$match", new BsonDocument
             {
-                { "level", new BsonDocument("$in", new BsonArray { "Error", "Critical" }) },
+                { "level", new BsonDocument("$in", new BsonArray { (int)LogLevel.Error, (int)LogLevel.Critical }) },
                 { "timestamp", new BsonDocument
                 {
                     { "$gte", startDate },
@@ -123,7 +124,7 @@ public class StatisticsService : IStatisticsService
 
         return result.Select(d => (object)new
         {
-            Level = d["_id"].AsString,
+            Level = ((LogLevel)d["_id"].AsInt32).ToString(),
             Count = d["count"].AsInt32
         }).ToList();
     }
@@ -140,7 +141,7 @@ public class StatisticsService : IStatisticsService
                 { "totalLogs", new BsonDocument("$sum", 1) },
                 { "errorCount", new BsonDocument("$sum", new BsonDocument("$cond", new BsonArray
                 {
-                    new BsonDocument("$in", new BsonArray { "$level", new BsonArray { "Error", "Critical" } }),
+                    new BsonDocument("$in", new BsonArray { "$level", new BsonArray { (int)LogLevel.Error, (int)LogLevel.Critical } }),
                     1,
                     0
                 }))},

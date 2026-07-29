@@ -8,7 +8,7 @@ import type {
 
 export const statisticsApi = {
   getErrorsPerDay: async (
-    from?: string,
+    from?: string, 
     to?: string
   ): Promise<ErrorsPerDayResponse[]> => {
     const params = new URLSearchParams();
