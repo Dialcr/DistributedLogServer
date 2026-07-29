@@ -1,5 +1,7 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 @theme {
   --color-background: #09090b;
   --color-foreground: #fafafa;
@@ -31,6 +33,89 @@
   --radius-xl: 0.75rem;
 }
 
+.light {
+  --color-background: #ffffff;
+  --color-foreground: #09090b;
+  --color-card: #ffffff;
+  --color-card-foreground: #09090b;
+  --color-popover: #ffffff;
+  --color-popover-foreground: #09090b;
+  --color-secondary: #f4f4f5;
+  --color-secondary-foreground: #09090b;
+  --color-muted: #f4f4f5;
+  --color-muted-foreground: #71717a;
+  --color-accent: #f4f4f5;
+  --color-accent-foreground: #09090b;
+  --color-border: #e4e4e7;
+  --color-input: #e4e4e7;
+  --color-sidebar: #fafafa;
+  --color-sidebar-foreground: #09090b;
+  --color-sidebar-border: #e4e4e7;
+  --color-sidebar-accent: #f4f4f5;
+  --color-sidebar-accent-foreground: #09090b;
+}
+
+.light .bg-zinc-950 {
+  background-color: #fafafa;
+}
+.light .bg-zinc-900 {
+  background-color: #ffffff;
+}
+.light .bg-zinc-900\/50 {
+  background-color: rgba(255, 255, 255, 0.5);
+}
+.light .bg-zinc-800 {
+  background-color: #f4f4f5;
+}
+.light .bg-zinc-800\/50 {
+  background-color: rgba(244, 244, 245, 0.5);
+}
+.light .bg-\[\#0c0c0e\] {
+  background-color: #fafafa;
+}
+.light .text-zinc-100 {
+  color: #09090b;
+}
+.light .text-zinc-300 {
+  color: #18181b;
+}
+.light .text-zinc-400 {
+  color: #27272a;
+}
+.light .text-zinc-500 {
+  color: #52525b;
+}
+.light .text-zinc-600 {
+  color: #71717a;
+}
+.light .text-zinc-700 {
+  color: #a1a1aa;
+}
+.light .border-zinc-800 {
+  border-color: #e4e4e7;
+}
+.light .border-zinc-800\/50 {
+  border-color: rgba(228, 228, 231, 0.5);
+}
+.light .hover\:bg-zinc-800:hover {
+  background-color: #e4e4e7;
+}
+.light .hover\:text-zinc-300:hover {
+  color: #18181b;
+}
+.light .hover\:bg-zinc-800\/50:hover {
+  background-color: rgba(228, 228, 231, 0.5);
+}
+.light .placeholder\:text-zinc-600::placeholder {
+  color: #a1a1aa;
+}
+.light .bg-blue-600\/10 {
+  background-color: rgba(59, 130, 246, 0.1);
+}
+.light .text-blue-400 {
+  color: #2563eb;
+}
+
 @layer base {
   *,
   *::before,
@@ -41,7 +126,10 @@
   body {
     background-color: var(--color-background);
     color: var(--color-foreground);
-    font-family: system-ui, -apple-system, sans-serif;
+    font-family:
+      system-ui,
+      -apple-system,
+      sans-serif;
   }
 }
 
